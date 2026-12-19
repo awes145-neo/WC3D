@@ -340,7 +340,7 @@ void ScanText (void)
 
 static  char    *levelnames[] =
 				{
-					"Wolf Map1",
+					"Hometown",
 					"Wolf Map2",
 					"Wolf Map3",
 					"Wolf Map4",
