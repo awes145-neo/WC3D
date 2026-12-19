@@ -239,7 +239,7 @@ int DebugKeys (void)
 
 	if (Keyboard[sc_E])		// E = quit level
 	{
-        if (gamestate.mapon == 9)
+        if (gamestate.mapon == 8)
             return 1;
 		if (tedlevel)
 			TEDDeath();
@@ -347,13 +347,13 @@ int DebugKeys (void)
 	{
 		CenterWindow(26,3);
 		PrintY+=6;
-		US_Print("  Warp to which level(1-10):");
+		US_Print("  Warp to which level(1-9):");
 		VW_UpdateScreen();
 		esc = !US_LineInput (px,py,str,NULL,true,2,0);
 		if (!esc)
 		{
 			level = atoi (str);
-			if (level>0 && level<=10)
+			if (level>0 && level<=9)
 			{
 				gamestate.mapon = level-1;
 				playstate = ex_warped;

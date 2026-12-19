@@ -53,7 +53,7 @@
 #define FLASHTICS	4
 
 
-#define NUMLEVELS	10		// victory once warping to anything plus (if that ever happens)
+#define NUMLEVELS	9		// victory once warping to anything plus (if that ever happens)
 
 #define VIEWX		0		// corner of view window
 #define VIEWY		0

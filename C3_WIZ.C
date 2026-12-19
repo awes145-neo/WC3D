@@ -48,8 +48,8 @@
 #define SPECTILESTART	18
 
 
-#define SHOTDAMAGE		3
-#define BIGSHOTDAMAGE	6
+#define SHOTDAMAGE		6
+#define BIGSHOTDAMAGE	12
 
 
 #define PLAYERSPEED	5120
